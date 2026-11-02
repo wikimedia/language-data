@@ -955,7 +955,7 @@ scriptgroups:
  # Maybe Thaana can be moved here from SouthAsian.
  # Maybe it can be unified with African.
   MiddleEastern: [Hebr, Syrc]
-  African: [Bamu, Copt, Ethi, Nkoo, Tfng, Vaii]
+  African: [Bamu, Copt, Ethi, Nkoo, Sund, Tfng, Vaii]
  # India, Nepal, Bangladesh, Sri-Lanka, Bhutan, Maldives.
  #
  # Thaana (Thaa, the script of Maldives) is here, even though it's RTL,
@@ -968,7 +968,7 @@ scriptgroups:
   SouthAsian: [Beng, Cakm, Deva, Gujr, Guru, Knda, Mlym, Mtei, Olck, Orya, Rohg, Saur, Sind, Sinh, Sylo, Taml, Telu, Tibt, Thaa, Wara]
   Cyrillic: [Cyrl]
   CJK: [Hani, Hans, Hant, Kore, Jpan, Yiii]
-  SouthEastAsian: [Bali, Batk, Bugi, Cham, Java, Khmr, Laoo, Lana, Mymr, Sund, Thai, Tale]
+  SouthEastAsian: [Bali, Batk, Bugi, Cham, Java, Khmr, Laoo, Lana, Mymr, Thai, Tale]
   Mongolian: [Mong]
   SignWriting: [Sgnw]
   NativeAmerican: [Cher, Cans]
