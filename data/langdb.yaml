@@ -115,6 +115,7 @@ languages:
   bho: [Deva, [AS], भोजपुरी]
   bi: [Latn, [PA], Bislama]
   bin: [Latn, [AF], Ẹdo]
+  bjj: [Deva, [AS], कन्नौजी]
   bjn: [Latn, [AS], Banjar]
   bkm: [Latn, [AF], Itaŋikom]
   blc: [Latn, [AM], ItNuxalkmc]
@@ -409,6 +410,7 @@ languages:
   kbd: [Cyrl, [EU, ME], адыгэбзэ]
   kbd-cyrl: [kbd]
   kbd-latn: [Latn, [EU], Qabardjajəbza]
+  kbo: [Latn, [AF], Kẹ̃lị̃kọ́]
   kbp: [Latn, [AF], Kabɩyɛ]
   kcg: [Latn, [AF], Tyap]
   kck: [Latn, [AF], tjikalanga]
@@ -581,6 +583,8 @@ languages:
   nds-nl: [Latn, [EU], Nedersaksisch]
   ne: [Deva, [AS], नेपाली]
   new: [Deva, [AS], नेपाल भाषा]
+  new-deva: [new]
+  new-newa: [Newa, [AS], 𑐣𑐾𑐥𑐵𑐮 𑐨𑐵𑐲𑐵]
   ng: [Latn, [AF], Oshiwambo]
   nia: [Latn, [AS], Li Niha]
   nit: [Telu, [AS], కొలామి]
@@ -616,6 +620,7 @@ languages:
   oc: [Latn, [EU], occitan]
   ojb: [Latn, [AM], Ojibwemowin]
   oka: [Latn, [AM], n̓səl̓xcin̓]
+  oki: [Latn, [AF], Ogiek]
   olo: [Latn, [EU], livvinkarjala]
   om: [Latn, [AF], Oromoo]
   ood: [Latn, [AM], "ʼOʼodham ha-ñeʼokĭ"]
@@ -964,7 +969,7 @@ scriptgroups:
  # Tibetan (Tibt) is here, even though it's classified as "Central Asian" by
  # Unicode, because linguistically and geographically it's closely related to
  # the Brahmic family.
-  SouthAsian: [Beng, Cakm, Deva, Gujr, Guru, Knda, Mlym, Mtei, Olck, Orya, Rohg, Saur, Sind, Sinh, Sylo, Taml, Telu, Tibt, Thaa, Wara]
+  SouthAsian: [Beng, Cakm, Deva, Gujr, Guru, Knda, Mlym, Mtei, Newa, Olck, Orya, Rohg, Saur, Sind, Sinh, Sylo, Taml, Telu, Tibt, Thaa, Wara]
   Cyrillic: [Cyrl]
   CJK: [Hani, Hans, Hant, Kore, Jpan, Yiii]
   SouthEastAsian: [Bali, Batk, Bugi, Cham, Java, Khmr, Laoo, Lana, Mymr, Sund, Thai, Tale]
